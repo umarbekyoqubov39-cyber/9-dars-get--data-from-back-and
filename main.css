@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  outline: none;
+}
+
+button {
+  border: none;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main {
+  flex-grow: 1;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.continer {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 10px;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  a {
+    color: black;
+  }
+}
+.info-btn {
+  color: white;
+  background-color: blue;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+header {
+  background-color: aliceblue;
+}
+main {
+  margin-top: 70px;
+}
+
+.toodu {
+  padding: 30px;
+  width: 200px;
+  border: 2px solid gray;
+  border-radius: 12px;
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.logo {
+  color: white;
+  background-color: green;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.learn-btn {
+  padding: 10px 20px;
+  background-color: green;
+  color: white;
+  border-radius: 14px;
+}
+
+.toodus {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.learn-btn:hover {
+  cursor: pointer;
+}
+
+@media (max-width: 470px) {
+  nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 468px) {
+  .toodus {
+    justify-content: center;
+  }
+}
